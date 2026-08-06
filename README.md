@@ -2,7 +2,7 @@
 **Google Data Analytics Professional Certificate — Capstone Case Study**
 
 ## Business Task
-Cyclistic is a Chicago-based bike-share company offering both single-ride/day passes (casual riders) and annual memberships (members). The marketing team believes annual members are more profitable than casual riders and wants to convert more casual riders into members.
+Cyclistic is a bike-share company offering both single-ride/day passes (casual riders) and annual memberships (members). The marketing team believes annual members are more profitable than casual riders and wants to convert more casual riders into members.
 
 **This analysis asks:** How do casual riders and annual members use Cyclistic differently, and what does that suggest for a conversion campaign?
 
@@ -59,7 +59,7 @@ Casual riders show a mildly higher preference for electric bikes across all seas
 | [Cyclistic_Capstone_Deck.pdf](./Cyclistic_Capstone_Deck.pdf) | Full presentation deck — quick view, no download needed |
 | [Cyclistic_Capstone_Deck.pptx](./Cyclistic_Capstone_Deck.pptx) | Editable version with native charts |
 | [cyclistic_summary_metrics.csv](./cyclistic_summary_metrics.csv) | Summary metrics behind every chart above |
-| [Tableau Public — Navy Pier chart](#) | Interactive version <!-- add link once published --> |
+
 
 ### Supporting files (cleaned data, full detail)
 | File | Description |
