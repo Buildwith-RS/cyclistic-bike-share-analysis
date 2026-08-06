@@ -1,11 +1,6 @@
 # Cyclistic Bike-Share Analysis
 **Google Data Analytics Professional Certificate — Capstone Case Study**
 
-## Repo description (for the GitHub "About" field)
-> Case study analyzing how Cyclistic's annual members and casual riders use the bike-share service differently, to inform a membership-conversion marketing strategy. Google Data Analytics Capstone.
-
----
-
 ## Business Task
 Cyclistic is a Chicago-based bike-share company offering both single-ride/day passes (casual riders) and annual memberships (members). The marketing team believes annual members are more profitable than casual riders and wants to convert more casual riders into members.
 
