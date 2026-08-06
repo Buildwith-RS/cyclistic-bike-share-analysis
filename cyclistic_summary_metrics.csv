@@ -1,0 +1,5 @@
+month,season,avg_ride_length_casual_min,avg_ride_length_member_min,casual_weekend_pct,member_weekend_pct,navy_pier_casual,navy_pier_member
+Jan 2026,Winter,13.08,11.62,25.5,17.8,174,187
+Apr 2026,Spring,16.16,11.26,29.9,19.5,2752,1133
+Aug 2025,Summer,21.70,13.08,44.7,28.5,10979,2672
+Oct 2025,Fall,18.11,12.12,36.8,21.8,4749,1363
